@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Topic Listing - Complete Website</title>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght=300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="container nav-flex">
+            <span class="site-topic-logo">Topic</span>
+            <nav>
+                <ul>
+                    <li><a href="#home">HOME</a></li>
+                    <li><a href="#browse-topics">BROWSE TOPICS</a></li>
+                    <li><a href="#how-it-works">HOW IT WORKS</a></li>
+                    <li><a href="#faqs">FAQS</a></li>
+                    <li><a href="#contact">CONTACT</a></li>
+                    <li class="dropdown">
+                        <a href="#">PAGES <i class="fas fa-chevron-down"></i></a>
+                    </li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1>Discover. Learn. Enjoy</h1>
+            <p class="subtitle">platform for creatives around the world</p>
+            <div class="search-box">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Design, Code, Marketing, Finance ...">
+                <button class="search-btn">Search</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="browse-topics" class="page-section topics-main-section">
+        <div class="container">
+            <h2 class="section-title">Browse Topics</h2>
+            
+            <div class="topic-tabs">
+                <a href="#" class="tab-link active">Design</a>
+                <a href="#" class="tab-link">Marketing</a>
+                <a href="#" class="tab-link">Finance</a>
+                <a href="#" class="tab-link">Music</a>
+                <a href="#" class="tab-link">Education</a>
+            </div>
+
+            <div class="topic-cards-grid">
+                
+                <div class="topic-card">
+                    <span class="topic-count-small">14</span>
+                    <h3>Web Design</h3>
+                    <p>Topic Listing Template based on Bootstrap 5</p>
+                    <div class="illustration-placeholder">
+                        <img src="undraw_Remote_design_team_re_urdx.png" width="150px" height="150px">
+                    </div>
+                </div>
+                
+                <div class="topic-card">
+                    <span class="topic-count-small">75</span>
+                    <h3>Graphic</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                    <div class="illustration-placeholder">
+                        <img src="undraw_Redesign_feedback_re_jvm0.png" width="150px" height="150px">
+                    </div>
+                </div>
+
+                <div class="topic-card">
+                    <span class="topic-count-small">25</span>
+                    <h3>Logo Design</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur</p>
+                    <div class="illustration-placeholder">
+                        <img src="colleagues-working-cozy-office-medium-shot.png" width="150px"height="150px" >
+                    </div>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="how-it-works" class="page-section how-it-works-section">
+        <div class="container">
+            <h2 class="section-title">How It Works</h2>
+            
+            <div class="timeline">
+                
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fas fa-search"></i></div>
+                    <div class="step-content">
+                        <h3>Search your favourite topic</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Reiciendis, cumque magnam? Sequi, cupiditate quibusdam alias illum sed esse ad dignissimos libero sunt, quisquam numquam alias Voluptas, accusamus omnis?</p>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fas fa-bookmark"></i></div>
+                    <div class="step-content">
+                        <h3>Bookmark & Keep it for yourself</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sint animi necessitatibus aperiam repudiandae nam omnis est vel quo, nihil repellat quia velit error modi earum similique odit Doloremque, repudiandae?</p>
+                    </div>
+                </div>
+
+                <div class="timeline-step">
+                    <div class="step-icon"><i class="fas fa-book-reader"></i></div>
+                    <div class="step-content">
+                        <h3>Read & Enjoy</h3>
+                        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Autem doloremque, vitae velit, officiis nam quibusdam id quod non molestias inventore.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <section id="faqs" class="page-section faqs-section">
+        
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            
+            
+            <div class="faqs-layout">
+                <div class="faqs-illustration">
+                    
+                    <p class="placeholder-text">
+                        <img src="faq_graphic.jpg" width="400px" height="400px">
+                    </p>
+                    
+                </div>
+
+                <div class="faqs-accordion">
+                    
+                    <div class="accordion-item">
+                        
+                        <div class="accordion-header" onclick="toggleAccordion(1)">
+                            What is Topic Listing?
+                        </div>
+                        <div class="accordion-content" id="content-1">
+                            <p>Topic Listing is free Bootstrap 5 CSS template. You are allowed to redistribute this template on any other template collection website without our permission. Please contact TemplateMo. Thank you.</p>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(2)">
+                            How to find a topic?
+                        </div>
+                        <div class="accordion-content" id="content-2">
+                            <p>You can use the search bar on the homepage or browse through the different categories in the "Browse Topics" section.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="accordion-item">
+                        <div class="accordion-header" onclick="toggleAccordion(3)">
+                            Does it need to paid?
+                        </div>
+                        <div class="accordion-content" id="content-3">
+                            <p>No, this template is completely free to use. You can download and modify it for your projects.</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="page-section contact-section">
+        <div class="container">
+            <h2 class="section-title">Get in touch</h2>
+            
+            <div class="contact-layout">
+                <div class="contact-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3153.2530103758364!2d-122.42084578468165!3d37.79133187975877!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8085808b89d44cf7%3A0xc49d034293e6203a!2sSan%20Francisco%20Park%20Presidio!5e0!3m2!1sen!2sin!4v1645000000000!5m2!1sen!2sin" width="100%" height="450" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+
+                <div class="contact-details">
+                    
+                    <div class="office-location">
+                        <h3>Head office</h3>
+                        <p>Bay St & Larkin St, San Francisco, CA 94109, United States</p>
+                        <p class="contact-info">Phone: 305-240-9671</p>
+                        <p class="contact-info">Email: <a href="mailto:info@company.com">info@company.com</a></p>
+                    </div>
+
+                    <div class="office-location">
+                        <h3>Dubai office</h3>
+                        <p>Burj Park, Downtown Dubai, United Arab Emirates</p>
+                        <p class="contact-info">Phone: 110-220-3300</p>
+                        <p class="contact-info">Email: <a href="mailto:hello@company.com">hello@company.com</a></p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Topic Listing Template. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script> 
+</body>
+</html>
